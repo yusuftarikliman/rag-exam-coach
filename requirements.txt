@@ -1,0 +1,3 @@
+# Install the project (editable) plus all dependencies declared in pyproject.toml:
+#   pip install -r requirements.txt
+-e .
